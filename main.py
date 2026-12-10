@@ -1,13 +1,19 @@
-"""Write the make.fun Office Joke-Off entry text to entry.txt.
+"""Write the make.fun "One-Sentence Office Joke-Off" entry to entry.txt.
 
-The entry is a single short joke written verbatim, with no trailing newline.
-The output directory is taken from the MAKEFUN_OUTPUT_DIR environment variable,
-falling back to /output, and is created if it does not already exist.
+The entry is one original office joke confined to a single sentence and kept
+short of the 200-character limit: the boss calls the workplace a family, and
+the speaker takes the claim literally by arriving late, clearing out the
+fridge, and asking the boss for money.
+
+The text is written verbatim with no trailing newline. The output directory is
+taken from the MAKEFUN_OUTPUT_DIR environment variable, falling back to
+/output, and is created if it does not already exist.
 """
 
 import os
 
-ENTRY_TEXT = "Our standup is just nine people reading their to-do lists aloud in a circle, like a support group for tasks nobody finished."
+# One sentence, well under 200 characters, written to entry.txt verbatim.
+ENTRY_TEXT = "My boss said we're a family here, so now I show up late, eat everything in the fridge, and ask him for money."
 
 
 def main():
